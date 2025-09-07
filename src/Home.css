@@ -1,0 +1,349 @@
+.home {
+  font-family: 'Inter', sans-serif;
+  color: #232441;
+  background: #faf9fd;
+  padding-bottom: 80px;
+}
+
+.section {
+  max-width: 900px;
+  margin: 36px auto;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 32px rgba(60,60,60,0.07);
+  padding: 38px 32px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-height: 320px;
+  margin-top: 32px;
+  gap: 38px;
+}
+
+.hero-left {
+  flex: 2;
+}
+.hero-right {
+  flex: 1.2;
+}
+.hero-badge {
+  background: #f3f0fd;
+  color: #7c5cff;
+  border-radius: 12px;
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .5px;
+}
+.hero h1 {
+  font-size: 2.35rem;
+  font-weight: 800;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.hero-actions {
+  margin-top: 28px;
+  display: flex;
+  gap: 14px;
+}
+.hero-btn,
+.hero-btn--ghost {
+  padding: 11px 22px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background .18s, color .18s, border .18s;
+}
+.hero-btn {
+  background: #7c5cff;
+  color: #fff;
+}
+.hero-btn--ghost {
+  background: #fff;
+  color: #7c5cff;
+  border: 1.7px solid #e5dbfc;
+}
+.hero-tags {
+  margin-top: 18px;
+}
+.hero-tags span {
+  background: #f3f0fd;
+  color: #7c5cff;
+  padding: 6px 16px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-right: 8px;
+}
+
+.hero-journey {
+  background: #f7f3fc;
+  border-radius: 14px;
+  padding: 16px 20px 18px 18px;
+  box-shadow: 0 2px 10px rgba(124,92,255,0.07);
+  min-width: 160px;
+}
+.today-journey-label {
+  color: #ab8fff;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.hero-journey ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0 0;
+}
+.hero-journey li {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.why-benefits {
+  display: flex;
+  gap: 24px;
+  margin-top: 22px;
+}
+.why-benefits > div {
+  flex: 1;
+  background: #f4f4fa;
+  border-radius: 12px;
+  padding: 18px 16px 14px;
+  box-shadow: 0 2px 10px rgba(140,130,230,0.05);
+}
+.why-benefits strong {
+  font-size: 17px;
+  color: #7c5cff;
+}
+
+.programs-grid {
+  display: flex;
+  gap: 28px;
+  margin-top: 28px;
+}
+.program-card {
+  flex: 1;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(124,92,255,0.04);
+  overflow: hidden;
+}
+.program-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+.program-card h3 {
+  margin: 15px 0 6px;
+  font-size: 19px;
+  color: #121c42;
+}
+.program-card p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.program-card .tags span {
+  background: #f3f0fd;
+  color: #7c5cff;
+  font-size: 12px;
+  border-radius: 7px;
+  padding: 4px 11px;
+  margin-right: 7px;
+}
+
+.features-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 20px;
+}
+.features-flex > div {
+  flex: 1 1 260px;
+  background: #faf8fe;
+  border-radius: 11px;
+  padding: 16px 13px;
+}
+
+.pricing-table-container {
+  margin-top: 22px;
+}
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #f6f4fe;
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 14.5px;
+}
+.pricing-table th,
+.pricing-table td {
+  border: 1px solid #efeefd;
+  padding: 10px 14px;
+  text-align: center;
+}
+.pricing-table th {
+  background: #ebe7ff;
+  color: #6a52c0;
+  font-weight: 600;
+}
+.pricing-table td:first-child {
+  text-align: left;
+  color: #39396e;
+  font-weight: 500;
+}
+
+.plans-grid {
+  display: flex;
+  gap: 22px;
+  margin-top: 22px;
+}
+.plan-card {
+  flex: 1;
+  background: #f9f8fd;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(124,92,255,0.06);
+  padding: 26px 16px;
+  text-align: center;
+}
+.plan-label {
+  color: #7c5cff; font-weight: 700; font-size: 15px;
+}
+.plan-price {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #121c42;
+  margin: 13px 0 17px 0;
+}
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 13px 0;
+}
+.plan-card ul li {
+  font-size: 13.7px;
+  margin-bottom: 6px;
+  color: #5454a4;
+}
+.plan-btn {
+  background: #7c5cff;
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 0;
+  width: 90%;
+  font-size: 15.5px;
+  font-weight: 600;
+  margin-top: 8px;
+  cursor: pointer;
+  transition: background .15s;
+}
+.plan-btn--highlight {
+  background: #4e20bd;
+}
+.hub-section {
+  background: #f7f7fe;
+  text-align: center;
+}
+.hub-links {
+  margin-top: 11px;
+}
+.hub-links a {
+  background: #f3f0fd;
+  color: #7c5cff;
+  font-size: 15px;
+  border-radius: 7px;
+  margin: 0 5px;
+  padding: 7px 15px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background .12s, color .12s;
+}
+.hub-links a:hover {
+  background: #7c5cff;
+  color: #fff;
+}
+
+.testimonials {
+  display: flex;
+  gap: 21px;
+  margin-top: 18px;
+}
+.testimonials > div {
+  flex: 1;
+  background: #f5f2fd;
+  border-radius: 13px;
+  box-shadow: 0 2px 10px rgba(124,92,255,0.05);
+  padding: 17px 14px;
+  font-size: 15px;
+}
+.stars {
+  color: #ffcd36;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.faq {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 15px;
+}
+.faq > div {
+  flex: 1 1 200px;
+  background: #f4f0fd;
+  border-radius: 11px;
+  padding: 16px 14px;
+  box-shadow: 0 2px 8px rgba(124,92,255,0.04);
+}
+.faq strong {
+  color: #7c5cff;
+  font-size: 15.5px;
+}
+
+.final-cta {
+  background: #f3f0fd;
+  text-align: center;
+}
+.final-cta .cta-btn {
+  background: #7c5cff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 16px 13px 0 0;
+  cursor: pointer;
+  transition: background .15s;
+}
+.final-cta .cta-btn--ghost {
+  background: #fff;
+  color: #7c5cff;
+  border: 1.7px solid #e5dbfc;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #faf9fd;
+  border-top: 1px solid #eaebfa;
+  padding: 34px 24px 12px 24px;
+  font-size: 15px;
+  color: #7978a2;
+}
+.footer-links a {
+  color: #7978a2;
+  margin-right: 10px;
+  text-decoration: none;
+}

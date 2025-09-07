@@ -1,0 +1,77 @@
+.popup-trigger {
+  background: #7c5cff;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .14s;
+  margin-right: 9px;
+}
+
+.modal-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  left: 0; top: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0,0,0,0.40);
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 32px 28px 24px;
+  border-radius: 16px;
+  box-shadow: 0 6px 32px rgba(60,60,60,0.16);
+  width: 100%;
+  max-width: 380px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  right: 18px;
+  top: 16px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.modal-content label {
+  display: block;
+  margin-top: 14px;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #6a52c0;
+}
+
+.modal-content input,
+.modal-content textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 5px;
+  border: 1px solid #e4e8ee;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.modal-content textarea {
+  min-height: 60px;
+  resize: vertical;
+}
+
+.modal-submit-btn {
+  margin-top: 15px;
+  background: #7c5cff;
+  color: #fff;
+  border: none;
+  padding: 12px 0;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
